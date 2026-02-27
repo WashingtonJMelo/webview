@@ -1,0 +1,73 @@
+/* Estiliza o fundo da página inteira*/
+
+body {
+    font-family: sans-serif; /*Fonte sem serifa, mais moderna*/
+    display: flex; /*Ativa o modo de alinhamento flexível*/
+    display: contents;
+    justify-content: center;/*Centraliza na horizontal*/
+    align-items: center;/* Centraliza na vertical*/
+    height: 100vh;/*Garante que o corpo ocupe a altura toda da tela*/
+    margin: 0; /* Tira espaços indesejados nas bordas*/
+   
+}
+/*Estiliza a nossa 'caixa-principal' definida noo HTML*/
+.caixa-principal{
+    /*background-color: rgb(35, 143, 185); /*Fundo branco para a caixa*/
+    padding: 80px; /*Espaço interno*/
+    /*border-radius: 12px;/* Arredonda as pontas da caixa*/
+    /*box-shadow: 0 4px 10px rgba(0,0,0,0.1); /*Sombra suave para dar profundidade*/
+    text-align: left;/*Centraliza o texto dentro da caixa*/
+    font-family: sans-serif; /*Fonte sem serifa, mais moderna*/
+     /*Ativa o modo de alinhamento flexível*/
+    justify-content: center;/*Centraliza na horizontal*/
+    height: 10vh;/*Garante que o corpo ocupe a altura toda da tela*/
+    margin: 10%; /* Tira espaços indesejados nas bordas*/
+}
+.caixa-principal p{
+
+    color: #8a1818;
+}
+
+.h1{
+    background-color: rgb(18, 114, 66); /*Fundo branco para a caixa*/
+    padding: 30px; /*Espaço interno*/
+    border-radius: 12px;/* Arredonda as pontas da caixa*/
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1); /*Sombra suave para dar profundidade*/
+    text-align: center;/*Centraliza o texto dentro da caixa*/
+    font-family: sans-serif; /*Fonte sem serifa, mais moderna*/
+    display: flex; /*Ativa o modo de alinhamento flexível*/
+    justify-content: center;/*Centraliza na horizontal*/
+    align-items: center;/* Centraliza na vertical*/
+    height: 10vh;/*Garante que o corpo ocupe a altura toda da tela*/
+    margin: 0; /* Tira espaços indesejados nas bordas*/
+  
+    
+}
+.rodape{
+    /*background-color: rgb(35, 143, 185); /*Fundo branco para a caixa*/
+    padding: 180px; /*Espaço interno*/
+    /*border-radius: 12px;/* Arredonda as pontas da caixa*/
+    /*box-shadow: 0 4px 10px rgba(0,0,0,0.1); /*Sombra suave para dar profundidade*/
+    text-align: center;/*Centraliza o texto dentro da caixa*/
+    font-family: sans-serif; /*Fonte sem serifa, mais moderna*/
+     /*Ativa o modo de alinhamento flexível*/
+    justify-content: center;/*Centraliza na horizontal*/
+    height: 100vh;/*Garante que o corpo ocupe a altura toda da tela*/
+    margin: 0; /* Tira espaços indesejados nas bordas*/
+}
+/*Estiliza o botão*/
+
+button {
+    background-color: #007bff; /* Azul vibrante */
+    color: white;              /* Texto branco */
+    border: none;              /* Tira a borda padrão do Windows */
+    padding: 10px 20px;        /* Tamanho do botão */
+    border-radius: 5px;        /* Arredonda o botão */
+    cursor: pointer;           /* Faz aparecer a 'mãozinha' ao passar o mouse */
+    transition: 0.3s;          /* Deixa a animação de cor suave */
+}
+
+/* Efeito ao passar o mouse no botão */
+button:hover {
+    background-color: #8a1818; /* Escurece o azul no hover */
+}

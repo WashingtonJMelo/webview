@@ -1,0 +1,36 @@
+/* Estiliza o fundo da página inteira*/
+
+body {
+    background-color: #53970e; /*Cor cinza clara no fundo*/
+    font-family: sans-serif; /*Fonte sem serifa, mais moderna*/
+    display: flex; /*Ativa o modo de alinhamento flexível*/
+    justify-content: center;/*Centraliza na horizontal*/
+    align-items: center;/* Centraliza na vertical*/
+    height: 100vh;/*Garante que o corpo ocupe a altura toda da tela*/
+    margin: 0; /* Tira espaços indesejados nas bordas*/
+}
+/*Estiliza a nossa 'caixa-principal' definida noo HTML*/
+.caixa-principal{
+    background-color: rgb(214, 207, 207); /*Fundo branco para a caixa*/
+    padding: 30px; /*Espaço interno*/
+    border-radius: 12px;/* Arredonda as pontas da caixa*/
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1); /*Sombra suave para dar profundidade*/
+    text-align: center;/*Centraliza o texto dentro da caixa*/
+    
+}
+/*Estiliza o botão*/
+
+button {
+    background-color: #007bff; /* Azul vibrante */
+    color: white;              /* Texto branco */
+    border: none;              /* Tira a borda padrão do Windows */
+    padding: 10px 20px;        /* Tamanho do botão */
+    border-radius: 5px;        /* Arredonda o botão */
+    cursor: pointer;           /* Faz aparecer a 'mãozinha' ao passar o mouse */
+    transition: 0.3s;          /* Deixa a animação de cor suave */
+}
+
+/* Efeito ao passar o mouse no botão */
+button:hover {
+    background-color: #8a1818; /* Escurece o azul no hover */
+}
